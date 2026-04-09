@@ -1,0 +1,47 @@
+/* Seletor universal */
+*{
+    margin:0; /* Remove os espaços externos - Primeiro número (10px) é Esquerda/Direita e o Segundo (20px) é Cima/Baixo */
+    padding:0; /* Remove os espaços internos - 4 números (10px 10px 5px 20px) = Ordem horária: Cima, Direita, Baixo, Esquerda */
+    box-sizing:border-box;
+}
+body{
+    background:transparent;
+}
+#container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    padding:10px;
+}
+#conteudo-principal{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    width:100%;
+}
+header{
+    background:goldenrod;
+    text-align:center;
+    padding:20px;
+}
+.conteudo{
+    background:purple;
+    color:white;
+    text-align:center;
+    padding:100px
+}
+.conteudo article{
+    display:flex;
+    flex-direction:column;
+    text-align:center;
+}
+aside{
+    flex:1; /* Faz com que o aisde ocupe menor espaço */
+    background:lightgreen;
+    padding:20px;
+}
+footer{
+    background:yellow;
+    padding:40px;
+    text-align:center;
+}
